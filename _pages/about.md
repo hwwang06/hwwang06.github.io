@@ -137,5 +137,5 @@ Baixuan Xu, Haochen Shi, Weiqi Wang, Yangqiu Song
 - HKUST [Engineering Student Ambassador](https://seng.hkust.edu.hk/engineering-student-ambassador-program)
 - Volunteer at UIUC Grainger College of Engineering [Study Abroad](https://ipeng.grainger.illinois.edu/) Fair 
 
-## Acknowledgement
-I worked closely with [Weiqi Wang](https://mighty-weaver.github.io/), [Xinyu Geng](https://ornamentt.github.io/), [Haochen Shi](https://scholar.google.com/citations?user=1dteS3wAAAAJ&hl=zh-CN&inst=1381320739207392350), [Qing Zong](https://zongqing0068.github.io/) and many others. Thanks for their mentorship!  
+<!-- ## Acknowledgement
+I worked closely with [Weiqi Wang](https://mighty-weaver.github.io/), [Xinyu Geng](https://ornamentt.github.io/), [Haochen Shi](https://scholar.google.com/citations?user=1dteS3wAAAAJ&hl=zh-CN&inst=1381320739207392350), [Qing Zong](https://zongqing0068.github.io/) and many others. Thanks for their mentorship!   -->
