@@ -58,7 +58,7 @@ More info about configuring Academic Pages can be found in [the guide](https://a
 
 I am Hanwen Wang, final year UG student at Hong Kong University of Science and Technology ([HKUST](https://hkust.edu.hk)). I am fortunate to be supervised by [Prof. Yuji Zhang](https://celestinezyj.github.io/), [Prof. May Fung](https://mayrfung.github.io), [Prof. Yangqiu Song](https://www.cse.ust.hk/~yqsong/). I did my exchange study at [UIUC](https://illinois.edu). 
 
-I am broadly interested in LLM alignment, agent and multimodal LLM. Previously, I worked on projects regarding fact checking ([GProofT](https://aclanthology.org/2024.fever-1.14.pdf)), deep search agent ([GeoBrowse](https://arxiv.org/abs/2604.04017)) and self-evolving agent ([ToolBench](https://hwwang06.github.io)). 
+I am broadly interested in LLM alignment, agent and multimodal LLM. Previously, I worked on projects regarding fact checking ([GProofT](https://aclanthology.org/2024.fever-1.14.pdf)), deep search agent ([GeoBrowse](https://arxiv.org/abs/2604.04017), [XLingual](https://hwwang06.github.io)) and self-evolving agent ([ToolSmith](https://hwwang06.github.io)). 
 
 **🔥I am looking for PhD position starting from 2027 Fall, focusing on making adaptive and trustworthy LLM agents. I am also open to Research Intern positions.**
 
